@@ -41,14 +41,14 @@ Transpose (3 x 2):
 ## How to compile and run
 
 ```bash
-gcc transpose.c -o transpose
+gcc 2D_transpose.c -o transpose
 ./transpose
 ```
 
 On Windows (PowerShell):
 
 ```powershell
-gcc transpose.c -o transpose.exe
+gcc 2D_transpose.c -o transpose.exe
 .\transpose.exe
 ```
 
